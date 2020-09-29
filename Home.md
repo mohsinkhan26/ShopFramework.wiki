@@ -43,6 +43,7 @@ In Unity projects, Game Designers, Game Developers and Game Artists need to work
 * 
 
 ### TODO - Work in progress ###
+* [ ] Load JSON and respective images mentioned in the JSON from referenced folder
 * [ ] Beautify the entry and show the selected respective sprite in the entry for the UX perspective
 * [ ] Improve the shop entry in the shop reorderable list
 * [ ] Show buttons with clear text instead of `ContextMenu` functions

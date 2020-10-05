@@ -17,6 +17,8 @@ In Unity projects, Game Designers, Game Developers and Game Artists need to work
 ### Features ###
 * Pick a folder for the data asset under asset folder
 * Only one Excel Sheet is enough for all the people with different hats to get the reference of the Shop structure which only Game Designers are allowed to edit
+* Load JSON and respective images mentioned in the JSON from referenced folder
+* Load all the data from the selected folder
 * Game Designers
     * Can able to do changes in the excel sheet and export in JSON to see the effect in game
 * Game Developers
@@ -43,11 +45,9 @@ In Unity projects, Game Designers, Game Developers and Game Artists need to work
 * 
 
 ### TODO - Work in progress ###
-* [ ] Load JSON and respective images mentioned in the JSON from referenced folder
 * [ ] Beautify the entry and show the selected respective sprite in the entry for the UX perspective
 * [ ] Improve the shop entry in the shop reorderable list
 * [ ] Show buttons with clear text instead of `ContextMenu` functions
-* [ ] Load all the data from the selected folder
 * [ ] Write a delegate function as when a change is saved in the `ShopData.asset` file which will show effect in the game if the game is running in Editor
 * [ ] Write a delegate function as when a change is saved in the `ShopDesign.asset` file which will show effect in the game if the game is running in Editor
 
